@@ -1,17 +1,15 @@
-# ATM-application-in-C++-
-A miniproject on implementing operations of ATM Machine which includes Deposit, withdraw of amount and balance enquiry of an account using C++.
-# Features
-Since it is an ATM Machine. Initially I declared some of the accounts and initialized the amount to zero. And doing following operations on that account.
+# C++ ATM Simulator
 
-1.Deposit
+A lightweight console application in C++ that models core ATM operations including deposits, withdrawals, and balance inquiries.
 
-2.Withdrawal
+## Structure
 
-3.Balance Enquiry
+- `atm.cpp`
 
-# Modules
-1.Deposit
+## Stack
 
-2.Withdrawal
+C++
 
-3.Balance Enquiry
+---
+
+Maintained by [Abdelrahman Bahaa](https://github.com/sweetpotatoX) · [Portfolio](https://abdelrahmanbahaa.me) · [LinkedIn](https://www.linkedin.com/in/abdelrahman-bhaa)
